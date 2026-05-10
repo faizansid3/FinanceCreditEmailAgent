@@ -1,0 +1,26 @@
+invoice_no,client,amount,due_date,email,payment_status,notes
+INV-2024-001,Rajesh Industries Pvt Ltd,45000.00,2026-05-03,rajesh@rajeshind.com,Pending,Key account - handle carefully
+INV-2024-002,Mehta Global Trading,12500.00,2026-04-28,accounts@mehtaglobal.com,Pending,
+INV-2024-003,Sharma & Sons Construction,87000.00,2026-04-22,finance@sharmasons.in,Pending,Large contract - priority follow-up
+INV-2024-004,Patel Exports International,6750.00,2026-04-15,patel.exports@gmail.com,Pending,
+INV-2024-005,Kumar Tech Solutions,23400.00,2026-03-25,billing@kumartech.io,Pending,30+ days - review for legal
+INV-2024-006,Gupta Pharmaceuticals Ltd,155000.00,2026-03-10,accounts@guptapharma.com,Pending,Critical account - legal review pending
+INV-2024-007,Tata Logistics Partners,38000.00,2026-05-08,finance@tatalogistics.co.in,Pending,Recent invoice
+INV-2024-008,Infosys Vendor Services,9200.00,2026-05-01,vendor@infosyspartners.com,Pending,
+INV-2024-009,Reliance Trade Networks,67500.00,2026-04-20,trade@reliancenetworks.com,Escalated,Previously escalated manually
+INV-2024-010,Agarwal Manufacturing Co,14300.00,2026-04-10,agarwal.mfg@hotmail.com,Pending,
+INV-2024-011,Wipro Supply Chain,4500.00,2026-05-15,supply@wipro.com,Pending,Not yet due
+INV-2024-012,Jain Brothers Textiles,92000.00,2026-04-05,jain.textiles@gmail.com,Pending,High value - urgent
+INV-2024-013,Singh Automobile Works,31000.00,2026-05-09,singh.auto@yahoo.com,Pending,1 day overdue
+INV-2024-014,Nair Constructions Kerala,18750.00,2026-04-18,nair.constr@keralabuild.com,Pending,
+INV-2024-015,Bose Electronics Ltd,5600.00,2026-05-05,accounts@boseelectronics.in,Paid,Payment received 08-May
+INV-2024-016,Chopra Financial Services,42000.00,2026-03-20,finance@choprafs.com,Pending,40+ days - urgent legal review
+INV-2024-017,Verma Retail Chain,11200.00,2026-04-30,billing@vermaretail.com,Pending,
+INV-2024-018,Desai Import Export,29800.00,2026-05-02,desai.ie@gmail.com,Pending,
+INV-2024-019,Reddy Agro Products,7650.00,2026-04-25,reddy.agro@agroind.com,Pending,
+INV-2024-020,Kapoor Hotels Group,210000.00,2026-03-05,finance@kapoorhotels.com,Pending,Major account - 65 days overdue
+INV-2024-021,Mishra Software Labs,8900.00,2026-05-12,billing@mishralabs.tech,Pending,Not yet due
+INV-2024-022,Pandey Cement Works,33500.00,2026-04-12,pandey.cement@gmail.com,Pending,
+INV-2024-023,Trivedi Auto Parts,16400.00,2026-05-07,trivedi@autoparts.co.in,Pending,3 days overdue
+INV-2024-024,Iyer Consulting Group,,2026-04-16,iyer@consult.com,Pending,Missing amount - edge case
+INV-2024-025,Banerjee Shipping Co,55000.00,2026-02-28,shipping@banerjee.in,Pending,70+ days overdue - immediate action
